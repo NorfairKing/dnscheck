@@ -1,2 +1,4 @@
-packages: */*.cabal
+packages:
+  dnscheck
+
 test-show-details: direct
