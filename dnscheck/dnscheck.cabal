@@ -4,7 +4,7 @@ cabal-version: 1.12
 --
 -- see: https://github.com/sol/hpack
 --
--- hash: 9dacd5aa3ee7e6c7546ce3d945af0ca6383601ac5880f286640e3b6000e88913
+-- hash: b8397c233405c6bef9843f5eef1d0e7174b8c32e7143c87d5e54639d0e992a61
 
 name:           dnscheck
 version:        0.0.0.0
@@ -13,6 +13,8 @@ bug-reports:    https://github.com/NorfairKing/dnscheck/issues
 author:         Tom Sydney Kerckhove
 maintainer:     syd@cs-syd.eu
 copyright:      Copyright (c) 2020-2022 Tom Sydney Kerckhove
+license:        MIT
+license-file:   LICENSE
 build-type:     Simple
 extra-source-files:
     options.nix

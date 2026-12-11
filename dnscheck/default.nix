@@ -22,6 +22,6 @@ mkDerivation {
   ];
   testToolDepends = [ sydtest-discover ];
   homepage = "https://github.com/NorfairKing/dnscheck#readme";
-  license = "unknown";
+  license = lib.licenses.mit;
   mainProgram = "dnscheck";
 }

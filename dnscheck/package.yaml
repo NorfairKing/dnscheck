@@ -1,5 +1,6 @@
 name: dnscheck
 version: 0.0.0.0
+license: MIT
 github: "NorfairKing/dnscheck"
 author: "Tom Sydney Kerckhove"
 maintainer: "syd@cs-syd.eu"
